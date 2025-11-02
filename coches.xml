@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<taller>
+    <coche id="1">
+        <marca>Tesla</marca>
+        <modelo>Model S</modelo>
+    </coche>
+    <coche id="2">
+        <marca>BMW</marca>
+        <modelo>i8</modelo>
+    </coche>
+</taller>
